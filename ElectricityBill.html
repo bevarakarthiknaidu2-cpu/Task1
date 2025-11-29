@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ElectricityBill</title>
+    <link type="text/css" rel="stylesheet" href="./ElectricityBill.css"></link>
+</head>
+<body>
+    <div class="container">
+        <div class="form-box">
+            <h2>Electricity Bill Calculator</h2>
+            <h3>2500030230-B.KARTHIK NAIDU</h3>
+            <h3>Current Traiff Slabs:</h3>
+        <table border="2.5">
+            <tr>
+                <th>Consumption Slab (Units) </th>
+                <th>Rate per Unit (₹) </th>
+                <tr>
+                    <td>First 100 units (0 - 100)</td>
+                    <td>5</td>
+                    <tr>
+                    <td>Next 100 units (101 - 200) </td>
+                <td>7</td></tr>
+                <tr>
+                    <td>Above 200 units (201+) </td>
+                    <td>10</td>
+                </tr>
+                </tr>
+            </tr>
+        </table>
+        <h3> Enter Units Consumed:</h3>
+<input type="number" id="units" placeholder="Enter Units" ><br><br>
+<button onclick="calculateBill()">Calculate</button>
+<p id="result"></p>
+        </div>
+    </div>
+
+    <script src="./ElectricityBill.js"></script>
+</body>
+</html>
